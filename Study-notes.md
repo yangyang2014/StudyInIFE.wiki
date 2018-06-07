@@ -1,5 +1,5 @@
 ##  如何理解ARIA？
-<button aria-label="Close" onclick="myDialog.close()">X</button>
+先举一个例子：`<button aria-label="Close" onclick="myDialog.close()">X</button>`
 按钮（button）元素被定义为一个关闭（close）按钮，按钮中间有一个“X”字符。辅助软件并不能知道X是什么意思，所以需要aria-label标签来为辅助设备提供相应的标识来告诉它这个button是close的作用
 ###  WHAT IS ARIA?
 Accessible Rich Internet Applications (ARIA)  is a set of attributes that define ways to make Web content and Web applications (especially those developed with Ajax, JavaScript and more recent web technologies like Bootstrap) more accessible to people with disabilities. For example, ARIA enables accessible navigation landmarks, JavaScript widgets, form hints and error messages, live content updates, and more.
